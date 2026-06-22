@@ -1,0 +1,6 @@
+from pydantic import BaseModel
+
+class Customer(BaseModel):
+    customer_id: int
+    customer_name: str
+    email: str
